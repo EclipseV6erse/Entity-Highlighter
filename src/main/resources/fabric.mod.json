@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "entityhighlighter",
+  "version": "${version}",
+  "name": "EntityHighlighter",
+  "description": "Highlights entities you are aiming at (helps in getting a better aim!!)",
+  "authors": [
+    "EclipseVerse"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/EclipseV6erse/Entity-Highlighter"
+  },
+  "license": "All Rights Reserved",
+  "icon": "assets/entityhighlighter/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.eclipseverse.entityhighlighter.EntityHighlighterClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
